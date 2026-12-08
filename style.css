@@ -184,6 +184,21 @@ header a, header .sub-logo {
     color: var(--text-color);
 }
 
+main .bio-text a,
+main .bio-text a:visited {
+    color: #48cae4 !important;
+    text-decoration: underline !important;
+    text-decoration-color: rgba(72, 202, 228, 0.45) !important;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+main .bio-text a:hover,
+main .bio-text a:focus-visible {
+    color: #ffffff !important;
+    text-decoration-color: #ffffff !important;
+}
+
 .highlights {
     display: grid;
     grid-template-columns: 1fr 1fr;
